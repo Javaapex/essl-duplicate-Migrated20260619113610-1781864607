@@ -1,0 +1,86 @@
+{
+  "applicationType": "HTML_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": "HTML",
+    "hasUi": true,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.example.project"
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/all",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/get",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/add",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/update",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/delete",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/",
+      "source_file": "index.html",
+      "page_type": "spa_route",
+      "component": "LoginPage"
+    },
+    {
+      "route": "/profile",
+      "source_file": "App.js",
+      "page_type": "spa_route",
+      "component": "ProfilePage"
+    },
+    {
+      "route": "/register",
+      "source_file": "App.js",
+      "page_type": "spa_route",
+      "component": "RegistrationPage"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 59708,
+    "baseUrl": "http://localhost:59708"
+  }
+}
